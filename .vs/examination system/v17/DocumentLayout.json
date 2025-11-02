@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\c#\\examination system\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B5E67E44-9951-4818-808F-192B41659326}|examination system\\examination system.csproj|e:\\c#\\examination system\\examination system\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5E67E44-9951-4818-808F-192B41659326}|examination system\\examination system.csproj|solutionrelative:examination system\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5E67E44-9951-4818-808F-192B41659326}|examination system\\examination system.csproj|e:\\c#\\examination system\\examination system\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5E67E44-9951-4818-808F-192B41659326}|examination system\\examination system.csproj|solutionrelative:examination system\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5E67E44-9951-4818-808F-192B41659326}|examination system\\examination system.csproj|e:\\c#\\examination system\\examination system\\examsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5E67E44-9951-4818-808F-192B41659326}|examination system\\examination system.csproj|solutionrelative:examination system\\examsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5E67E44-9951-4818-808F-192B41659326}|examination system\\examination system.csproj|e:\\c#\\examination system\\examination system\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5E67E44-9951-4818-808F-192B41659326}|examination system\\examination system.csproj|solutionrelative:examination system\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5E67E44-9951-4818-808F-192B41659326}|examination system\\examination system.csproj|e:\\c#\\examination system\\examination system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5E67E44-9951-4818-808F-192B41659326}|examination system\\examination system.csproj|solutionrelative:examination system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Student.cs",
+              "DocumentMoniker": "E:\\c#\\examination system\\examination system\\Student.cs",
+              "RelativeDocumentMoniker": "examination system\\Student.cs",
+              "ToolTip": "E:\\c#\\examination system\\examination system\\Student.cs",
+              "RelativeToolTip": "examination system\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T13:08:28.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Teacher.cs",
+              "DocumentMoniker": "E:\\c#\\examination system\\examination system\\Teacher.cs",
+              "RelativeDocumentMoniker": "examination system\\Teacher.cs",
+              "ToolTip": "E:\\c#\\examination system\\examination system\\Teacher.cs",
+              "RelativeToolTip": "examination system\\Teacher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T12:56:55.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ExamSystem.cs",
+              "DocumentMoniker": "E:\\c#\\examination system\\examination system\\ExamSystem.cs",
+              "RelativeDocumentMoniker": "examination system\\ExamSystem.cs",
+              "ToolTip": "E:\\c#\\examination system\\examination system\\ExamSystem.cs",
+              "RelativeToolTip": "examination system\\ExamSystem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T12:54:10.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Question.cs",
+              "DocumentMoniker": "E:\\c#\\examination system\\examination system\\Question.cs",
+              "RelativeDocumentMoniker": "examination system\\Question.cs",
+              "ToolTip": "E:\\c#\\examination system\\examination system\\Question.cs",
+              "RelativeToolTip": "examination system\\Question.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T12:10:02.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\c#\\examination system\\examination system\\Program.cs",
+              "RelativeDocumentMoniker": "examination system\\Program.cs",
+              "ToolTip": "E:\\c#\\examination system\\examination system\\Program.cs",
+              "RelativeToolTip": "examination system\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T12:09:16.579Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
